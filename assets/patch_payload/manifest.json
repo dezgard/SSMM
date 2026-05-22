@@ -1,0 +1,13 @@
+[
+  "manifest.json",
+  "menu/main/WorldSelectionPane.class",
+  "mods/ModClassLoader.class",
+  "mods/ModLoader.class",
+  "mods/ModLogger.class",
+  "mods/SectorSpaceAPI.class",
+  "org/eclipse/jdt/internal/jarinjarloader/JarRsrcLoader$1.class",
+  "org/eclipse/jdt/internal/jarinjarloader/JarRsrcLoader.class",
+  "org/eclipse/jdt/internal/jarinjarloader/JarRsrcLoader$ManifestInfo.class",
+  "org/eclipse/jdt/internal/jarinjarloader/ModClassLoader.class",
+  "org/eclipse/jdt/internal/jarinjarloader/ModLogger.class"
+]
